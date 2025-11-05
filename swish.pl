@@ -33,7 +33,7 @@ contem(curry, pimenta).
 vegetariano(salada).
 picante(curry).
 
-% --- Pedidos e alergias (AGRUPADOS) ---
+% --- Pedidos e alergias ---
 pede(ana, curry).
 pede(bruno, salada).
 pede(carla, brownie).
